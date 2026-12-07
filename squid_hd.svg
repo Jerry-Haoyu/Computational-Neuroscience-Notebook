@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 500" width="640" height="1000">
+  <defs>
+    <clipPath id="right"><rect x="160" y="0" width="160" height="500"/></clipPath>
+    <!-- arm paths -->
+    <path id="a1" d="M108 318 C80 352 52 388 66 420 C76 442 66 458 52 452"/>
+    <path id="a2" d="M136 330 C126 366 114 398 120 428 C124 450 112 464 100 458"/>
+    <path id="a3" d="M160 336 L160 448"/>
+    <path id="a4" d="M184 330 C194 366 206 398 200 428 C196 450 208 464 220 458"/>
+    <path id="a5" d="M212 318 C240 352 268 388 254 420 C244 442 254 458 268 452"/>
+    <g id="arms">
+      <use href="#a1"/><use href="#a2"/><use href="#a3"/><use href="#a4"/><use href="#a5"/>
+    </g>
+    <!-- body shapes -->
+    <path id="finL" d="M112 62 C82 74 52 110 44 148 Q50 162 98 160 Z"/>
+    <path id="finR" d="M208 62 C238 74 268 110 276 148 Q270 162 222 160 Z"/>
+    <path id="mantle" d="M160 18 C118 18 96 88 96 160 L94 238 Q160 256 226 238 L224 160 C224 88 202 18 160 18 Z"/>
+    <rect id="head" x="74" y="224" width="172" height="112" rx="46"/>
+  </defs>
+
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- arms: outline, then split color -->
+    <g stroke="#1b1b1b" stroke-width="36"><use href="#arms"/></g>
+    <g stroke="#ec8f3e" stroke-width="23"><use href="#arms"/></g>
+    <g stroke="#e14b5c" stroke-width="23" clip-path="url(#right)"><use href="#arms"/></g>
+  </g>
+
+  <!-- fins + mantle + head: orange layer, red right half, outline on top -->
+  <g fill="#ec8f3e"><use href="#finL"/><use href="#finR"/><use href="#mantle"/><use href="#head"/></g>
+  <g fill="#e14b5c" clip-path="url(#right)"><use href="#finL"/><use href="#finR"/><use href="#mantle"/><use href="#head"/></g>
+  <g fill="none" stroke="#1b1b1b" stroke-width="7" stroke-linejoin="round">
+    <use href="#finL"/><use href="#finR"/><use href="#mantle"/>
+  </g>
+  <!-- head drawn over mantle so its top edge shows -->
+  <g fill="#ec8f3e"><use href="#head"/></g>
+  <g fill="#e14b5c" clip-path="url(#right)"><use href="#head"/></g>
+  <use href="#head" fill="none" stroke="#1b1b1b" stroke-width="7"/>
+
+  <!-- glossy highlight -->
+  <g stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M124 92 C114 120 111 150 112 176"/>
+    <path d="M130 66 L128 74"/>
+  </g>
+
+  <!-- face -->
+  <g stroke="#1b1b1b" stroke-width="5">
+    <ellipse cx="120" cy="282" rx="25" ry="23" fill="#fff"/>
+    <ellipse cx="200" cy="282" rx="25" ry="23" fill="#fff"/>
+  </g>
+  <circle cx="122" cy="284" r="15" fill="#1b1b1b"/>
+  <circle cx="198" cy="284" r="15" fill="#1b1b1b"/>
+  <circle cx="127" cy="278" r="5" fill="#fff"/>
+  <circle cx="203" cy="278" r="5" fill="#fff"/>
+  <path d="M146 304 q14 13 28 0" stroke="#1b1b1b" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>

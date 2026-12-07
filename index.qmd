@@ -1,0 +1,17 @@
+---
+title: Computational Neuroscience 
+format: live-html
+pyodide:
+  packages:
+    - numpy
+---
+
+
+This is a student's notebook on computational neuroscience, the goal is to teach myself computational neuroscience 
+before possibly help in hosting [ECE498 RE Computational Neuroscience](https://courses.illinois.edu/schedule/2027/spring/ECE/498) with Professor Rainer Engelken. 
+
+This notebook comes with *practice problems* from books or my curisoity with the goal of testing Quarlate workflow that might be integrated with ECE498 RE. 
+
+:::{.callout-warning title="Error everywhere!"}
+I'm a total beginner to computational neruoscience and this note is full of errors. It would be much appreciated it errors can be flagged on github or emailed directly to hytang2@illinonis.edu
+:::

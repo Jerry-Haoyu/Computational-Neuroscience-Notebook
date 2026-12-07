@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: _site
+
+callout-icon: false
+
+website:
+  title: "A Primer for Computataionl Neuroscience" 
+  sidebar:
+    logo: squid_hd.svg
+    contents:
+      - index.qmd
+      - section: "Neuron and Recurrent Circuits"
+        contents:
+          - rc_equation/rc_equation.qmd
+  page-navigation: true      # previous/next links at the bottom of each page
+  favicon: squid_hd.svg
+
+format:
+  live-html:
+    theme: cosmo
+    toc: true
+
+pyodide:
+  packages:
+    - numpy
+    - matplotlib
