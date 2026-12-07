@@ -14,6 +14,8 @@ pyodide:
 
 ![A square current pulse charges the membrane: injected charge (red) collects on the inner face and leaks back out through the channels, so $V$ rises and then decays by the RC equation. Play with this in the code box below!](media/rc_pulse.gif)
 
+**The accompanying lab is at [Lab 1 From RC Equation to Spikes](https://217-77-12-61.sslip.io/course/comp-neuro-jerry-notes/flow/lab1/start/)**
+
 ## Neruon membrane as a RC Circuit
 
 A crude picture of neuron cells at equilibrium are:
